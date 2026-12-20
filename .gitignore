@@ -3,3 +3,9 @@ docker/nginx/conf.d/*
 !docker/nginx/conf.d/.gitkeep
 *.pem
 *.jtl
+.env
+rclone.conf
+MediaVerse_Evidence/
+.DS_Store
+Thumbs.db
+
